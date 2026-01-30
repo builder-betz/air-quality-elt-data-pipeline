@@ -1,0 +1,5 @@
+location_id,name,locality,timezone,country_id,country_code,country_name,sensor_id
+5522,Brisbane,South East Queensland,Australia/Brisbane,177,AU,Australia,1562167
+2878674,Melbourne,,Australia/Melbourne,117,AU,Australia,9458479
+1707188,Sydney,,Australia/Sydney,177,AU,Australia,7200405
+2077019,Perth,,Australia/Perth,177,AU,Australia,7671928

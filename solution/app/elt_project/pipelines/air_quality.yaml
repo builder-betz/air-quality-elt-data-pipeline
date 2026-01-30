@@ -1,0 +1,9 @@
+name: air_quality
+config: 
+  api_aq_raw_table_name: "air_quality_raw"
+  api_aq_stg_table_name: "air_quality_staging"
+  serving_table_name: "pm25_exposure_serving"
+  sensors_path: "./elt_project/data/air_quality/sensors.csv"
+  extract_template_path: "./elt_project/assets/sql/extract"
+  transform_template_path: "./elt_project/assets/sql/transform"
+  log_folder_path: "./elt_project/logs"
